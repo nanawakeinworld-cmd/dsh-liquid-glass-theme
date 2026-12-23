@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./01-cover.jpg" alt="潮汐 · DeepSeek Harness 液态玻璃主题">
+  <img src="./01-cover.jpg" alt="DSH Liquid Glass Theme">
 </p>
 
-# 潮汐 · DeepSeek Harness 主题
+# DSH Liquid Glass Theme
 
 **把海面的清透，装进每一次对话。**
 
-[⬇️ 下载 v0.3.234 安装包](https://github.com/nanawakeinworld-cmd/dsh-theme-tide/releases/download/v0.3.234/dsh-theme-tide-0.3.234.zip) · [查看 Releases](https://github.com/nanawakeinworld-cmd/dsh-theme-tide/releases)
+[⬇️ 下载 v0.3.234 安装包](https://github.com/nanawakeinworld-cmd/dsh-liquid-glass-theme/releases/download/v0.3.234/dsh-theme-tide-0.3.234.zip) · [查看 Releases](https://github.com/nanawakeinworld-cmd/dsh-liquid-glass-theme/releases)
 
 > DeepSeek Harness 客户端主题包，不是 DeepSeek 官网皮肤。本仓库仅用于分发可下载版本，不公开主题源码。
 
@@ -40,7 +40,7 @@
 | ![壁纸画廊](./04-wallpaper-gallery.jpg) | ![完整窗口](./05-full-window.jpg) |
 
 <p align="center">
-  <img src="./github-social-preview.jpg" alt="潮汐 · DeepSeek Harness 液态玻璃主题 · Social Preview">
+  <img src="./github-social-preview.jpg" alt="DSH Liquid Glass Theme · Social Preview">
 </p>
 
 ## 说明
@@ -51,3 +51,4 @@
 - 第三方许可与致谢见 [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md)。
 - 下载 ZIP SHA-256：`7643a302223c0eed6bfb62ab323a57c8f26c9ed77a1dc3b4cb8bedcd94c4af25`
 - 解压后 TGZ SHA-256：`addf33ad2a30f9a75afa971b0304a7314ac36fdfb2a5b5bef8f55aa89edaef66`
+
