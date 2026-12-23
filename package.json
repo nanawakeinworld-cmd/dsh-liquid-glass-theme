@@ -11,9 +11,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nanawakeinworld-cmd/dsh-theme-tide.git"
+    "url": "git+https://github.com/nanawakeinworld-cmd/dsh-liquid-glass-theme.git"
   },
-  "homepage": "https://github.com/nanawakeinworld-cmd/dsh-theme-tide",
+  "homepage": "https://github.com/nanawakeinworld-cmd/dsh-liquid-glass-theme",
   "files": [
     "lib",
     "cordis.patch.yml",
@@ -33,3 +33,4 @@
     }
   }
 }
+
